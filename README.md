@@ -44,5 +44,5 @@ Es el cierre del trimestre: qué necesita el proyecto para crecer, qué se ofrec
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Empren/Tema-12` de `Epic-Repository` (privado).
+- Versión en Unity 6: rama [`Empren/Tema-12`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Empren/Tema-12) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
 - Anterior: [Epic-Tema11](https://github.com/Epic-Wonder-Lab/Epic-Tema11).
